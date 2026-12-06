@@ -9,7 +9,6 @@ const slugify = (text) => text
     .split(' ')
     .filter((word) => word !== '')
     .join('-');
-    // .replace(/[^a-z0-9 ]/g, '')
 
 console.log(slugify('Add a database or other storage') === 'add-a-database-or-other-storage');
 console.log(slugify('  Cruz   blanca  ') === 'cruz-blanca');
