@@ -36,7 +36,7 @@
  * @property {string} algorithm - Algoritmo en notación estándar.
  */
 
-const beginnerSteps = [
+export const beginnerSteps = [
   {
     id: 'white-cross',
     title: 'Cruz blanca',
